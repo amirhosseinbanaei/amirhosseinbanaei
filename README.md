@@ -65,20 +65,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-Total Time: 11 hrs 37 mins
+Total Time: 14 hrs 41 mins
 
-Other        6 hrs 38 mins         █████████░░░░░░░░░░░░░░░░   36.38 %
-TypeScript   3 hrs 25 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.76 %
-Markdown     2 hrs 18 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.66 %
-JSON         2 hrs 17 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 %
-JavaScript   1 hr 10 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.46 %
-CSHTML       52 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.81 %
-Bash         40 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 %
-HTML         17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
-Text         9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.88 %
-YAML         8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.74 %
+TypeScript   5 hrs 36 mins         ███████░░░░░░░░░░░░░░░░░░   28.56 %
+Other        4 hrs 57 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.22 %
+Markdown     2 hrs 30 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.81 %
+JSON         2 hrs 18 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.76 %
+JavaScript   1 hr 8 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.82 %
+CSHTML       52 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 %
+Bash         40 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 %
+Prisma       26 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.21 %
+HTML         17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.51 %
+YAML         15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.32 %
 ```
 
 <!--END_SECTION:waka-->
