@@ -65,18 +65,17 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 December 2026 - To: 26 December 2026
+From: 20 December 2026 - To: 27 December 2026
 
-Total Time: 56 mins
+Total Time: 40 mins
 
-Other        2 hrs 31 mins         ██████████████████▒░░░░░░   72.85 %
-Bash         17 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 %
-YAML         16 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 %
-TypeScript   11 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.68 %
-Python       9 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.72 %
-SSH Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 %
-Docker       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
-Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 %
+Other        17 mins               ███████▓░░░░░░░░░░░░░░░░░   30.79 %
+YAML         16 mins               ███████░░░░░░░░░░░░░░░░░░   28.15 %
+Bash         12 mins               █████▓░░░░░░░░░░░░░░░░░░░   22.10 %
+Python       9 mins                ████▒░░░░░░░░░░░░░░░░░░░░   16.94 %
+SSH Config   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
+Docker       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 %
+Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
 ```
 
 <!--END_SECTION:waka-->
